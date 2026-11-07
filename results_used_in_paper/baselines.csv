@@ -1,0 +1,7 @@
+,0
+majority_accuracy,0.8387755102040817
+pr_auc_no_skill,0.16122448979591836
+brier_no_skill,0.1352311536859642
+prevalence,0.16122448979591836
+n,1470.0
+leavers,237.0

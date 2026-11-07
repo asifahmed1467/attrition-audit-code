@@ -1,0 +1,4 @@
+check,auc
+Single vs other: StockOptionLevel alone (-level),0.9195
+Single vs other: all other features incl. StockOptionLevel,0.9359829787234042
+Single vs other: other features WITHOUT StockOptionLevel,0.5713531914893617

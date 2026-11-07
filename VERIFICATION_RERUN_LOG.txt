@@ -1,0 +1,67 @@
++ python3 run_cv.py ../WA_Fn-UseC_-HR-Employee.csv ../res
+fold 1/25 done in 28s  XGB AUC=0.808
+fold 2/25 done in 25s  XGB AUC=0.842
+fold 3/25 done in 54s  XGB AUC=0.839
+fold 4/25 done in 65s  XGB AUC=0.841
+fold 5/25 done in 131s  XGB AUC=0.803
+fold 6/25 done in 32s  XGB AUC=0.810
+fold 7/25 done in 28s  XGB AUC=0.855
+fold 8/25 done in 27s  XGB AUC=0.875
+fold 9/25 done in 25s  XGB AUC=0.785
+fold 10/25 done in 23s  XGB AUC=0.820
+fold 11/25 done in 23s  XGB AUC=0.835
+fold 12/25 done in 23s  XGB AUC=0.798
+fold 13/25 done in 24s  XGB AUC=0.832
+fold 14/25 done in 25s  XGB AUC=0.770
+fold 15/25 done in 25s  XGB AUC=0.870
+fold 16/25 done in 25s  XGB AUC=0.849
+fold 17/25 done in 23s  XGB AUC=0.857
+fold 18/25 done in 22s  XGB AUC=0.792
+fold 19/25 done in 22s  XGB AUC=0.806
+fold 20/25 done in 21s  XGB AUC=0.823
+fold 21/25 done in 23s  XGB AUC=0.866
+fold 22/25 done in 24s  XGB AUC=0.870
+fold 23/25 done in 24s  XGB AUC=0.763
+fold 24/25 done in 22s  XGB AUC=0.782
+fold 25/25 done in 23s  XGB AUC=0.851
+done
++ python3 side_analyses.py ../WA_Fn-UseC_-HR-Employee.csv ../res
+                        target       auc
+0      Gender (Male vs Female)  0.517016
+1    Marital (Single vs other)  0.935983
+2   Marital (Married vs other)  0.684428
+3  Marital (Divorced vs other)  0.764580
+StockOptionLevel                    0.482116
+Department_Sales                    0.021137
+JobRole_Human Resources             0.019586
+BusinessTravel_Travel_Frequently    0.018214
+JobRole_Manufacturing Director      0.017439
+dtype: float32
+StockOptionLevel    0    1   2   3
+MaritalStatus                     
+Divorced            8  195  75  49
+Married           153  401  83  36
+Single            470    0   0   0
+            mediator   r2_full  ...  coef_male    p_male
+0             logInc  0.247798  ...   0.028395  0.670125
+1  TotalWorkingYears  0.464060  ...  -0.240866  0.714686
+2           JobLevel  0.261464  ...   0.031864  0.772140
+
+[3 rows x 7 columns]
+        MonthlyIncome  TotalWorkingYears  JobLevel
+Gender                                            
+Female    6686.566327          11.726190  2.117347
+Male      6380.507937          10.981859  2.028345
+seed-42 split XGB AUC 0.8122146610388492
+local example prob 0.9848326 actual 1 base -1.6410276
++ python3 analyze.py ../WA_Fn-UseC_-HR-Employee.csv ../res
+analysis done
++ python3 fix_figs.py ../res
++ python3 run_noSOL_and_checks.py ../WA_Fn-UseC_-HR-Employee.csv ../res
+noSOL done 65 s
+bootstrap done 66 s
+proxy checks done
+leak check done 145 s
+ALL DONE 145 s
++ echo ALLDONE
+ALLDONE

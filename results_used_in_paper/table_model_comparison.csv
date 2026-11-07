@@ -1,0 +1,17 @@
+test,pair,metric,diff,p,auc_a,auc_b,b,c
+corrected resampled t (5x5 CV),XGB vs LR,roc_auc,-0.001323611528388513,0.9119272491550646,,,,
+corrected resampled t (5x5 CV),XGB vs LR,pr_auc,0.002378796290106673,0.9291702016367471,,,,
+corrected resampled t (5x5 CV),XGB vs LR,f1,-0.001084391119710455,0.9655371299004329,,,,
+corrected resampled t (5x5 CV),XGB vs RF,roc_auc,0.023328221685072415,0.027575039323086418,,,,
+corrected resampled t (5x5 CV),XGB vs RF,pr_auc,0.07500010290398587,0.0006118105749271859,,,,
+corrected resampled t (5x5 CV),XGB vs RF,f1,0.04634848165800544,0.04761493227567451,,,,
+corrected resampled t (5x5 CV),LR vs RF,roc_auc,0.02465183321346093,0.09082055961770769,,,,
+corrected resampled t (5x5 CV),LR vs RF,pr_auc,0.0726213066138792,0.023756638282224497,,,,
+corrected resampled t (5x5 CV),LR vs RF,f1,0.04743287277771589,0.12257948009356545,,,,
+"DeLong (pooled OOF, repeat 1)",XGB vs LR,roc_auc,-0.0009718671827144698,0.9179919654075102,0.8257175220124495,0.826689389195164,,
+"McNemar exact (pooled OOF, repeat 1)",XGB vs LR,errors,,0.6963409692892951,,,79.0,85.0
+"DeLong (pooled OOF, repeat 1)",XGB vs RF,roc_auc,0.04054294523665303,0.00013111574131710244,0.8257175220124495,0.7851745767757965,,
+"McNemar exact (pooled OOF, repeat 1)",XGB vs RF,errors,,0.1284754320857598,,,64.0,47.0
+"DeLong (pooled OOF, repeat 1)",LR vs RF,roc_auc,0.0415148124193675,0.0011299967380692722,0.826689389195164,0.7851745767757965,,
+"McNemar exact (pooled OOF, repeat 1)",LR vs RF,errors,,0.11864782596955128,,,111.0,88.0
+"McNemar exact (original single split, recovered)",RF vs XGB,errors,,0.8450189828872681,,,12.0,14.0

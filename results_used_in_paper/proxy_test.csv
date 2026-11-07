@@ -1,0 +1,5 @@
+target,auc
+Gender (Male vs Female),0.5170164437657149
+Marital (Single vs other),0.9359829787234042
+Marital (Married vs other),0.6844276736126
+Marital (Divorced vs other),0.7645795040145976

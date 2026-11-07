@@ -1,0 +1,26 @@
+fold 1/25 done in 26s  XGB AUC=0.808
+fold 2/25 done in 26s  XGB AUC=0.842
+fold 3/25 done in 27s  XGB AUC=0.839
+fold 4/25 done in 26s  XGB AUC=0.841
+fold 5/25 done in 26s  XGB AUC=0.803
+fold 6/25 done in 26s  XGB AUC=0.810
+fold 7/25 done in 27s  XGB AUC=0.855
+fold 8/25 done in 27s  XGB AUC=0.875
+fold 9/25 done in 27s  XGB AUC=0.785
+fold 10/25 done in 26s  XGB AUC=0.820
+fold 11/25 done in 26s  XGB AUC=0.835
+fold 12/25 done in 26s  XGB AUC=0.798
+fold 13/25 done in 27s  XGB AUC=0.832
+fold 14/25 done in 27s  XGB AUC=0.770
+fold 15/25 done in 26s  XGB AUC=0.870
+fold 16/25 done in 27s  XGB AUC=0.849
+fold 17/25 done in 26s  XGB AUC=0.857
+fold 18/25 done in 26s  XGB AUC=0.792
+fold 19/25 done in 26s  XGB AUC=0.806
+fold 20/25 done in 27s  XGB AUC=0.823
+fold 21/25 done in 26s  XGB AUC=0.866
+fold 22/25 done in 26s  XGB AUC=0.870
+fold 23/25 done in 27s  XGB AUC=0.763
+fold 24/25 done in 25s  XGB AUC=0.782
+fold 25/25 done in 26s  XGB AUC=0.851
+done
