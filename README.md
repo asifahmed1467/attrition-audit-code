@@ -6,6 +6,9 @@ Anonymous code package for the double-blind review. Everything runs from the pub
 `bash run_all.sh`. All seeds are fixed (42). Versions: Python 3.13, scikit-learn 1.9.1, xgboost 3.4.1, shap 0.54.1 (`requirements.txt`). Other versions can change small decimals.
 Data: `data/WA_Fn-UseC_-HR-Employee.csv` (public IBM HR Analytics dataset, md5 ad8207459e5732574372cf8ff619883f).
 
+## Colab notebook
+`ICEEICT_attrition_full_notebook.ipynb` (in the main folder of this repository) holds the dataset, all scripts, the saved results used in the paper and the code to re-run and compare everything. Open it in Google Colab and choose Runtime > Run all. No upload is needed.
+
 ## Folders
 - `code/`: original pipeline (unchanged by the revision).
   - `common.py`: preprocessing, ECE, F1 threshold, DeLong test.
